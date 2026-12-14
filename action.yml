@@ -211,7 +211,7 @@ runs:
           brew install ccache ninja
           brew install glew
         elif [[ "$RUNNER_OS" == "Windows" ]]; then
-          cmd //c 'choco install -y --no-progress nsis curl ninja'
+          cmd //c 'choco install -y --no-progress nsis curl ninja unzip'
         fi
 
     - name: Install Python
